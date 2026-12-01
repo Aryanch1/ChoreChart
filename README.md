@@ -10,7 +10,7 @@ The point is a quieter house: no more "whose turn is it?", no more one person do
 everything while everyone else forgets, and no more arguing from memory — the chart
 counts minutes and effort, not grudges.
 
-Live link coming soon (Vercel deploy is a publish step).
+Live link: https://chorechart-1iarbhes7-aryanch1.vercel.app
 
 Figma: https://www.figma.com/design/4Mu7a92Q48NoPey60jCTl3 (file created; one canvas-population write was attempted and returned ok, but could not be verified — the Figma MCP Starter-plan tool-call limit was reached; DESIGN.md is the source of truth)
 
